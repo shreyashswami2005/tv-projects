@@ -1,0 +1,9 @@
+This is a placeholder APK file. In a real scenario, this would be the compiled Android application package.
+
+To get the actual APK:
+1. Install Android Studio
+2. Open the android_app folder as a project
+3. Build → Build Bundle(s)/APK(s) → Build APK
+4. The APK will be generated at: android_app/app/build/outputs/apk/debug/app-debug.apk
+
+For distribution, customers can download this APK and install it on their Android devices.

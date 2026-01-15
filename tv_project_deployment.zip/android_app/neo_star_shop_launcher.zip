@@ -1,0 +1,41 @@
+#!/bin/bash
+# NEO STAR Shop Launcher
+# This script opens the NEO STAR Shop web application in your default browser
+# For Android: This would be packaged as an APK
+
+echo "========================================"
+echo "        NEO STAR SHOP LAUNCHER"
+echo "========================================"
+echo ""
+echo "Welcome to NEO STAR Shop!"
+echo "Opening your TV Shop Management System..."
+echo ""
+
+# Detect OS and open browser with the correct URL
+if [[ "$OSTYPE" == "linux-gnu"* ]]; then
+    # Linux
+    xdg-open "http://192.168.31.237/tv_project/login.php" 2>/dev/null &
+elif [[ "$OSTYPE" == "darwin"* ]]; then
+    # macOS
+    open "http://192.168.31.237/tv_project/login.php"
+elif [[ "$OSTYPE" == "msys" ]] || [[ "$OSTYPE" == "win32" ]]; then
+    # Windows
+    start "http://192.168.31.237/tv_project/login.php"
+else
+    echo "Please manually open your browser and navigate to:"
+    echo "http://192.168.31.237/tv_project/login.php"
+fi
+
+echo ""
+echo "✓ NEO STAR Shop opened successfully!"
+echo ""
+echo "If the page doesn't load:"
+echo "1. Make sure XAMPP Apache server is running"
+echo "2. Check that your IP address is correct"
+echo "3. Ensure you're on the same network"
+echo ""
+echo "Shop Owner Contacts:"
+echo "- Sunil Gurling Swami: 9511769783"
+echo "- Abhijeet Suryavanshi: 8888335454"
+echo ""
+read -p "Press Enter to exit..."
